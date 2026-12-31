@@ -2,7 +2,7 @@
 
 Prototipo de un marketplace con delivery: clientes, tiendas, motorizados y un administrador en una sola app web. Todos los datos son de ejemplo y los pagos son simulados.
 
-Sitio: https://wuiljosefp.github.io/mandadito/
+Sitio: https://wuiljosefp.github.io/mandadito/ (también funciona como prototipo en el celular: abrilo y elegí Cliente, Tienda, Motorizado o Admin arriba)
 
 ## El mapa
 
